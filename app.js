@@ -22,7 +22,7 @@ const passportLocalMongoose = require("passport-local-mongoose");
 app.use(express.urlencoded({ extended: true }));
 app.use(methodOverride("_method"));
 
-const mongodbURL =
+const mongodbURL = process.ENV.ATLASDB_URL;
 main()
   .then(() => {
     console.log("DB Connection successful");
