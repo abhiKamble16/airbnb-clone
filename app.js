@@ -23,8 +23,6 @@ app.use(express.urlencoded({ extended: true }));
 app.use(methodOverride("_method"));
 
 const mongodbURL =
-  "mongodb://abhijeetkamble2412_db_user:PXJ2LGVPKCevIwXb@ac-edd44su-shard-00-00.rmfrzf6.mongodb.net:27017,ac-edd44su-shard-00-01.rmfrzf6.mongodb.net:27017,ac-edd44su-shard-00-02.rmfrzf6.mongodb.net:27017/AirBnb?ssl=true&replicaSet=atlas-awku3a-shard-0&authSource=admin&appName=AirBnb";
-
 main()
   .then(() => {
     console.log("DB Connection successful");
