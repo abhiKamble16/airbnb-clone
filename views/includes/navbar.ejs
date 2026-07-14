@@ -1,0 +1,182 @@
+<nav class="navbar navbar-expand-md sticky-top">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="/listings">airbnb</a>
+    <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+      <div class="nav-center">
+        <!-- <a class="nav-link" href="/listings">Listings</a>
+        <a class="nav-link" href="/listings/new">New</a> -->
+
+        <div class="nav_center_menus">
+
+          <div>
+
+            <a href="/listings">Home</a>
+          </div>
+
+          <div>
+            <a href="/listings/new">Add New Listing</a>
+          </div>
+
+        </div>
+      </div>
+      <div class="navbar-nav ms-auto">
+        <% if (!currUser) { %>
+
+          <div class="signInDiv">
+            <a class="nav-link" href="/signup">Sign Up</a>
+          </div>
+          <div class="logInDiv">
+            <a class="nav-link" href="/login">Log In</a>
+          </div>
+          <% } %>
+            <% if (currUser) { %>
+              <div class="logInDiv" style="margin-left: 4px;">
+                <a class="nav-link" href="/logout">Log Out</a>
+              </div>
+              <% } %>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<div class="filter_container">
+  <div class="filter">
+    <div class="home_search">
+      <div class="home_icon">
+        <i class="fa-solid fa-house"></i>
+      </div>
+      <div class="home_search_text">
+        <p>Your Search</p>
+      </div>
+    </div>
+    <a href="/listings?category=Skiing">
+      <div class="home_filter">
+        <div class="home_icon">
+          <i class="fa-solid fa-person-skiing"></i>
+        </div>
+        <div class="home_search_text">
+          <p>Skiing</p>
+        </div>
+      </div>
+    </a>
+
+    <a href="/listings?category=Views">
+      <div class="home_filter">
+        <div class="home_icon">
+          <i class="fa-solid fa-tower-observation"></i>
+        </div>
+        <div class="home_search_text">
+          <p>Views</p>
+        </div>
+      </div>
+    </a>
+
+    <a href="/listings?category=Rooms">
+      <div class="home_filter">
+        <div class="home_icon">
+          <i class="fa-solid fa-person-shelter"></i>
+        </div>
+        <div class="home_search_text">
+          <p>Rooms</p>
+        </div>
+      </div>
+    </a>
+
+    <a href="/listings?category=Pools">
+      <div class="home_filter">
+        <div class="home_icon">
+          <i class="fa-solid fa-water-ladder"></i>
+        </div>
+        <div class="home_search_text">
+          <p>Pools</p>
+        </div>
+      </div>
+    </a>
+
+    <a href="/listings?category=Cabins">
+      <div class="home_filter">
+        <div class="home_icon">
+          <i class="fa-solid fa-house-flag"></i>
+        </div>
+        <div class="home_search_text">
+          <p>Cabins</p>
+        </div>
+      </div>
+    </a>
+
+    <a href="/listings?category=Beach">
+      <div class="home_filter">
+        <div class="home_icon">
+          <i class="fa-solid fa-umbrella-beach"></i>
+        </div>
+        <div class="home_search_text">
+          <p>Beach</p>
+        </div>
+      </div>
+    </a>
+
+    <a href="/listings?category=Parks">
+      <div class="home_filter">
+        <div class="home_icon">
+          <i class="fa-solid fa-mountain-sun"></i>
+        </div>
+        <div class="home_search_text">
+          <p>Parks</p>
+        </div>
+      </div>
+    </a>
+
+    <a href="/listings?category=Villa">
+      <div class="home_filter">
+        <div class="home_icon">
+          <i class="fa-solid fa-vihara"></i>
+        </div>
+        <div class="home_search_text">
+          <p>Villa</p>
+        </div>
+      </div>
+    </a>
+
+    <a href="/listings?category=Flat">
+      <div class="home_filter" style="border-right: 1px solid rgb(176, 176, 176);">
+        <div class="home_icon">
+          <i class="fa-solid fa-house-chimney-window"></i>
+        </div>
+        <div class="home_search_text">
+          <p>Flat</p>
+        </div>
+      </div>
+    </a>
+
+  </div>
+
+  <div class="location_container">
+    <div class="location_body">
+      <div class="location_text">
+        <p>Location</p>
+      </div>
+      <div class="location_icon">
+        <i class="fa-solid fa-location-dot"></i>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="Filter_container">
+    <div class="filter_body">
+
+      <i class="fa fa-filter"></i>
+
+    </div>
+  </div>
+
+  <div class="SwitchDiscount_container">
+    <div class="SwitchDiscount_body">
+
+      <div class="form-check form-switch">
+        <input class="form-check-input" type="checkbox" role="switch" id="switchCheckDefault">
+        <label class="form-check-label" for="switchCheckDefault" style="color: rgb(92, 92, 92);">Total Taxes</label>
+      </div>
+    </div>
+  </div>
+</div>

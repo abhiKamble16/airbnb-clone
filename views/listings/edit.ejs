@@ -1,0 +1,59 @@
+<% layout("/layouts/boilorplate") %>
+<body>
+    <div class="row mt-4">
+        <div class="col-lg-8 offset-lg-2 col-md-10 offset-md-1 mb-5">
+            <div class="card p-4 shadow-sm border-0 bg-light rounded-4">
+                <h3 class="mb-4"><strong>Edit Listing</strong></h3>
+                <form method="POST" action="/listings/<%= newList._id %>?_method=PUT" novalidate class="needs-validation" enctype="multipart/form-data">
+                    
+                    <div class="mb-3">
+                        <label for="title" class="form-label fw-semibold">Title</label>
+                        <input type="text" name="listing[title]" value="<%= newList.title %>" class="form-control" required>
+                        <div class="invalid-feedback">Title should be valid</div>
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="description" class="form-label fw-semibold">Description</label>
+                        <textarea name="listing[description]" class="form-control" rows="4" required><%= newList.description %></textarea>
+                        <div class="invalid-feedback">Description should be valid</div>
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="image" class="form-label fw-semibold">Update Image</label>
+                        <input type="file" name="listing[image]" class="form-control">
+                    </div>
+
+                    <div class="mb-3">
+                        <p class="form-label fw-semibold">Current Image Preview</p>
+                        <div class="orginalImage" style="max-width: 250px; border-radius: 8px; overflow: hidden; border: 1px solid #ddd;">
+                            <img src="<%= orginalImageURL %>" alt="Current Image" style="width: 100%; height: auto; object-fit: cover;">
+                        </div>
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="location" class="form-label fw-semibold">Location / City</label>
+                        <input type="text" name="listing[location]" value="<%= newList.location %>" class="form-control" required>
+                        <div class="invalid-feedback">Location should be valid</div>
+                    </div>
+
+                    <div class="row">
+                        <div class="mb-3 col-md-4">
+                            <label for="price" class="form-label fw-semibold">Price per Night (&#8377;)</label>
+                            <input type="number" name="listing[price]" value="<%= newList.price %>" class="form-control" required>
+                            <div class="invalid-feedback">Price should be valid</div>
+                        </div>
+
+                        <div class="mb-3 col-md-8">
+                            <label for="country" class="form-label fw-semibold">Country</label>
+                            <input type="text" name="listing[country]" value="<%= newList.country %>" class="form-control" required>
+                            <div class="invalid-feedback">Country should be valid</div>
+                        </div>
+                    </div>
+
+                    <button class="btn btn-brand w-100 py-2 mt-3">Save Changes</button>
+                </form>
+            </div>
+        </div>
+    </div>
+    <script src="/js/script.js"></script>
+</body>
